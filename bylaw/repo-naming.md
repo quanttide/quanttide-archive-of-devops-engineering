@@ -17,7 +17,7 @@
 ## 文档类仓库
 
 命名遵循 `<brand>-<category>-of-<domain>` 的格式。
-比如：`quanttide-handbook-of-devops`
+比如：`quanttide-handbook-of-devops-engineering`
 
 主要的类别包括：
 
